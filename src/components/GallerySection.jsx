@@ -25,7 +25,7 @@ const GallerySection = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
         {photos.map((photo, index) => (
           <div
-            key={index}
+            key={photo.src}
             className="overflow-hidden rounded-xl shadow-md transform hover:scale-105 transition duration-300"
             aria-label={`Memory photo ${index + 1}`}
           >
